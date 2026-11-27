@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="5-Maktab — Bilim, tarbiya va imkoniyatlar maskani. Maktabimiz binosi, sinfxonalari, sport zali va obodonlashtirilgan hovlisi bilan tanishing.">
+    <title>5-Maktab — Rasmiy Interaktiv Veb-Sayti</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#bosh-sahifa" class="logo">
+                <span class="logo-badge">5</span>
+                <div class="logo-text">
+                    <span class="logo-title">5-MAKTAB</span>
+                    <span class="logo-sub">Ta'lim va tarbiya maskani</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu" aria-label="Asosiy navigatsiya">
+                <ul class="nav-list">
+                    <li><a href="#bosh-sahifa" class="nav-link active">Bosh sahifa</a></li>
+                    <li><a href="#maktab-haqida" class="nav-link">Maktab haqida</a></li>
+                    <li><a href="#sinfxonalar" class="nav-link">Sinfxonalar</a></li>
+                    <li><a href="#maktab-hovlisi" class="nav-link">Maktab hovlisi</a></li>
+                    <li><a href="#sport-zali" class="nav-link">Sport zali</a></li>
+                    <li><a href="#galereya" class="nav-link">Galereya</a></li>
+                    <li><a href="#aloqa" class="nav-link">Aloqa</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menyuni ochish" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="bosh-sahifa">
+        <div class="hero-bg" style="background-image: url('images/exterior/main-building.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-decor-circles">
+            <span class="circle c1"></span>
+            <span class="circle c2"></span>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                <span>5-Sonli Umumiy O‘rta Ta'lim Maktabi</span>
+            </div>
+            <h1 class="hero-title">Bizning maktabimiz — kelajak sari birinchi qadam!</h1>
+            <p class="hero-subtitle">Bilim, tarbiya va imkoniyatlar maskani. Bizning maktabimiz bilan yaqindan tanishing!</p>
+            <div class="hero-buttons">
+                <a href="#maktab-haqida" class="btn btn-primary">
+                    <span>Maktab bilan tanishish</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#galereya" class="btn btn-outline">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                    <span>Rasmlarni ko‘rish</span>
+                </a>
+            </div>
+            <div class="hero-highlights">
+                <div class="highlight-item">
+                    <strong>2 Qavatli</strong>
+                    <span>Zamonaviy o‘quv binosi</span>
+                </div>
+                <div class="highlight-divider"></div>
+                <div class="highlight-item">
+                    <strong>2 ta IT Xona</strong>
+                    <span>Kompyuter va axborot texnologiyalari</span>
+                </div>
+                <div class="highlight-divider"></div>
+                <div class="highlight-item">
+                    <strong>Yopiq Sport Zali</strong>
+                    <span>Voleybol, basketbol va gimnastika</span>
+                </div>
+            </div>
+        </div>
+        <a href="#maktab-haqida" class="scroll-down" aria-label="Pastga tushish">
+            <span class="mouse"></span>
+        </a>
+    </section>
+
+    <!-- CAROUSEL — ASOSIY SLAYDER -->
+    <section class="carousel-section" id="slayder">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Virtual Sayohat</span>
+                <h2 class="section-title">5-Maktab hayotidan yorqin lavhalar</h2>
+                <p class="section-desc">Maktabimizning asosiy binosi, shinam sinfxonalari, sport zali va obodonlashtirilgan hovlisini slayder orqali tomosha qiling.</p>
+            </div>
+
+            <div class="carousel-wrapper reveal" id="mainCarousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Slide 1 -->
+                    <div class="carousel-slide active" data-img="images/exterior/main-building.jpg" data-title="5-Maktab asosiy o‘quv binosi" data-desc="Ikki qavatli asosiy bino, plitkali markaziy yo‘lak va atirgullar bilan bezatilgan gulzorlar.">
+                        <img src="images/exterior/main-building.jpg" alt="5-Maktab asosiy binosi">
+                        <div class="slide-caption">
+                            <span class="slide-badge">Tashqi ko‘rinish</span>
+                            <h3>5-Maktab asosiy o‘quv binosi</h3>
+                            <p>Ikki qavatli asosiy bino, plitkali markaziy yo‘lak va atirgullar bilan bezatilgan gulzorlar.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-slide" data-img="images/exterior/main-gate-festive.jpg" data-title="Maktabimizning asosiy kirish darvozasi" data-desc="O‘zbekiston bayrog‘i lentalari va bayramona bezaklar bilan bezatilgan asosiy kirish darvozasi.">
+                        <img src="images/exterior/main-gate-festive.jpg" alt="Maktab asosiy kirish darvozasi">
+                        <div class="slide-caption">
+                            <span class="slide-badge">Kirish qismi</span>
+                            <h3>Maktabimizning asosiy kirish darvozasi</h3>
+                            <p>O‘zbekiston bayrog‘i lentalari va bayramona bezaklar bilan bezatilgan asosiy kirish darvozasi.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-slide" data-img="images/classrooms/modern-it-lab.jpg" data-title="Zamonaviy kompyuter va dasturlash xonasi" data-desc="Yassi ekranli zamonaviy kompyuterlar, dasturlash mavzusidagi devoriy panno va guldonlar bilan jihozlangan IT xonasi.">
+                        <img src="images/classrooms/modern-it-lab.jpg" alt="Zamonaviy kompyuter xonasi">
+                        <div class="slide-caption">
+                            <span class="slide-badge">Sinfxonalar</span>
+                            <h3>Zamonaviy kompyuter va dasturlash xonasi</h3>
+                            <p>Yassi ekranli zamonaviy kompyuterlar, dasturlash mavzusidagi devoriy panno va guldonlar bilan jihozlangan IT xonasi.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="carousel-slide" data-img="images/sports/gym-hall.jpg" data-title="Keng va yorug‘ sport zali" data-desc="Voleybol to‘ri, basketbol halqasi, Olimpiya halqalari ramzi va maxsus bo‘yalgan yog‘och polli yopiq sport zali.">
+                        <img src="images/sports/gym-hall.jpg" alt="Maktab sport zali">
+                        <div class="slide-caption">
+                            <span class="slide-badge">Sport zali</span>
+                            <h3>Keng va yorug‘ sport zali</h3>
+                            <p>Voleybol to‘ri, basketbol halqasi, Olimpiya halqalari ramzi va maxsus bo‘yalgan yog‘och polli yopiq sport zali.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="carousel-slide" data-img="images/corridors/main-foyer.jpg" data-title="Maktab foyesi va asosiy yo‘lak" data-desc="O‘zbekiston Respublikasi Davlat Gerbi, ma'naviyat burchagi, naqshinkor gilamlar va xona gullari bilan bezatilgan foye.">
+                        <img src="images/corridors/main-foyer.jpg" alt="Maktab foyesi">
+                        <div class="slide-caption">
+                            <span class="slide-badge">Koridorlar</span>
+                            <h3>Maktab foyesi va asosiy yo‘lak</h3>
+                            <p>O‘zbekiston Respublikasi Davlat Gerbi, ma'naviyat burchagi, naqshinkor gilamlar va xona gullari bilan bezatilgan foye.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="carousel-slide" data-img="images/classrooms/english-classroom.jpg" data-title="Yorug‘ va ozoda o‘quv sinfxonasi" data-desc="Oq jildli partalar, O‘zbekiston bayroqchalari, sinf doskasi va o‘quv ko‘rgazmalari bilan jihozlangan xona.">
+                        <img src="images/classrooms/english-classroom.jpg" alt="O‘quv sinfxonasi">
+                        <div class="slide-caption">
+                            <span class="slide-badge">Sinfxonalar</span>
+                            <h3>Yorug‘ va ozoda o‘quv sinfxonasi</h3>
+                            <p>Oq jildli partalar, O‘zbekiston bayroqchalari, sinf doskasi va o‘quv ko‘rgazmalari bilan jihozlangan xona.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn prev-btn" id="carouselPrev" aria-label="Oldingi slayd">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <button class="carousel-btn next-btn" id="carouselNext" aria-label="Keyingi slayd">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+
+                <div class="carousel-dots" id="carouselDots"></div>
+                <div class="carousel-hint">Rasmni kattalashtirish uchun ustiga bosing</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAKTAB HAQIDA -->
+    <section class="about-section" id="maktab-haqida">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Maktab Haqida</span>
+                <h2 class="section-title">Ta'lim maskanimizning tashqi ko‘rinishi va infratuzilmasi</h2>
+                <p class="section-desc">5-maktab o‘quvchilarning sifatli bilim olishi uchun qulay, ozoda va obodonlashtirilgan muhitga ega.</p>
+            </div>
+
+            <div class="about-grid">
+                <!-- Card 1 -->
+                <article class="about-card reveal">
+                    <div class="about-img-wrap lightbox-trigger" data-img="images/exterior/main-building.jpg" data-title="5-Maktab asosiy binosi" data-desc="Maktab binosining zamonaviy va ozoda tashqi ko‘rinishi, kirish ayvoni va gullar bilan bezatilgan yo‘lak.">
+                        <img src="images/exterior/main-building.jpg" alt="5-Maktab asosiy binosi" loading="lazy">
+                        <span class="zoom-icon" aria-hidden="true">+</span>
+                    </div>
+                    <div class="about-body">
+                        <span class="about-label">Asosiy Bino</span>
+                        <h3>Maktab binosining zamonaviy va ozoda tashqi ko‘rinishi</h3>
+                        <p>Ikki qavatli asosiy o‘quv binosi fasadi sariq va oq ranglarda tartibli ta'mirlangan. Kirish peshtoqida “5-MAKTAB” yozuvi o‘rnatilgan bo‘lib, old qismida keng plitkali yo‘lak va pandus mavjud.</p>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="about-card reverse reveal">
+                    <div class="about-img-wrap lightbox-trigger" data-img="images/exterior/main-gate-festive.jpg" data-title="Maktabning asosiy kirish darvozasi" data-desc="Maktabimizning asosiy kirish darvozasi — o‘quvchilarni bilim olamiga chorlaydigan maskan.">
+                        <img src="images/exterior/main-gate-festive.jpg" alt="Maktabning asosiy kirish darvozasi" loading="lazy">
+                        <span class="zoom-icon" aria-hidden="true">+</span>
+                    </div>
+                    <div class="about-body">
+                        <span class="about-label">Kirish Darvozasi</span>
+                        <h3>O‘quvchilarni bilim olamiga chorlaydigan maskan</h3>
+                        <p>Maktabimizning oq panjarali asosiy kirish darvozasi milliy lentalar va bayramona bezaklar bilan bezatilgan. Darvoza ortida yashil daraxtlar va gullar bilan burkangan maktab hovlisi ko‘rinib turadi.</p>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="about-card reveal">
+                    <div class="about-img-wrap lightbox-trigger" data-img="images/exterior/shady-walkway.jpg" data-title="Soyali yo‘lak va qo‘shimcha o‘quv binosi" data-desc="Maktab hovlisida yashil daraxtlar va obodonlashtirilgan hudud mavjud.">
+                        <img src="images/exterior/shady-walkway.jpg" alt="Maktab hovlisidagi soyali yo‘lak" loading="lazy">
+                        <span class="zoom-icon" aria-hidden="true">+</span>
+                    </div>
+                    <div class="about-body">
+                        <span class="about-label">Obodonlashtirilgan Hudud</span>
+                        <h3>Yashil daraxtlar va ozoda ichki yo‘laklar</h3>
+                        <p>Maktab hovlisida tanasi oqlangan baland daraxtlar, toza asfalt yo‘laklar, chiqindi qutilari va oynavand kirish qismiga ega qo‘shimcha o‘quv binosi joylashgan.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SINFXONALAR -->
+    <section class="classrooms-section" id="sinfxonalar">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">O‘quv Xonalari</span>
+                <h2 class="section-title">Zamonaviy va shinam sinfxonalarimiz</h2>
+                <p class="section-desc">Har bir o‘quv xonasi dars jarayonlari uchun zarur jihozlar, ko‘rgazmali qurollar va qulay mebellar bilan ta'minlangan.</p>
+            </div>
+
+            <!-- Featured IT Classroom -->
+            <div class="featured-room reveal">
+                <div class="featured-room-gallery">
+                    <div class="main-room-photo lightbox-trigger" data-img="images/classrooms/modern-it-lab.jpg" data-title="Zamonaviy Kompyuter Xonasi (IT Lab)" data-desc="Zamonaviy monoblok va yassi ekranli kompyuterlar, dasturlash devoriy pannosi va oq dasturxonli o‘quv stollari.">
+                        <img src="images/classrooms/modern-it-lab.jpg" alt="Zamonaviy Kompyuter Xonasi" loading="lazy">
+                        <span class="room-badge-top">Maxsus IT Xona</span>
+                    </div>
+                    <div class="sub-room-photo lightbox-trigger" data-img="images/classrooms/it-lab-angle2.jpg" data-title="Kompyuter xonasining ikkinchi ko‘rinishi" data-desc="Yorug‘ deraza, konditsioner va devor bo‘ylab joylashtirilgan zamonaviy kompyuter stollari.">
+                        <img src="images/classrooms/it-lab-angle2.jpg" alt="Kompyuter xonasi ikkinchi burchak" loading="lazy">
+                    </div>
+                </div>
+                <div class="featured-room-info">
+                    <span class="room-category">Axborot Texnologiyalari</span>
+                    <h3>Zamonaviy Kompyuter Xonasi</h3>
+                    <p>Ushbu zamonaviy kompyuter xonasida o‘quvchilarning axborot texnologiyalari va dasturlash asoslarini o‘rganishlari uchun barcha sharoitlar yaratilgan. Xonada devor bo‘ylab joylashtirilgan zamonaviy monitorli kompyuterlar, markazda guruh bo‘lib ishlash uchun oq dasturxon yopilgan stollar, xona gullari va sovutish tizimi (konditsioner) mavjud.</p>
+                    <ul class="room-features">
+                        <li>Zamonaviy monitor va veb-kamerali kompyuterlar</li>
+                        <li>Dasturlash va brauzerlar bo‘yicha ko‘rgazmali devoriy bezaklar</li>
+                        <li>Guruh mashg‘ulotlari uchun markaziy o‘quv stollari</li>
+                    </ul>
+                    <button class="btn btn-primary open-modal-btn"
+                        data-title="Zamonaviy Kompyuter Xonasi"
+                        data-img="images/classrooms/modern-it-lab.jpg"
+                        data-desc="Xona devor bo‘ylab o‘rnatilgan yassi ekranli kompyuterlar, dasturlash mavzusidagi rang-barang devoriy panno, qidiruv tizimlari stendlari, markaziy o‘quv stollari va konditsioner bilan to‘liq jihozlangan.">
+                        Batafsil ko‘rish
+                    </button>
+                </div>
+            </div>
+
+            <!-- Classrooms Grid -->
+            <div class="rooms-grid">
+                <!-- Room 1: Informatics Room 2 -->
+                <div class="room-card reveal">
+                    <div class="room-img-box">
+                        <img src="images/classrooms/informatics-room.jpg" alt="Informatika va boshlang‘ich ta'lim xonasi" loading="lazy">
+                        <span class="room-tag">Informatika Xonasi</span>
+                    </div>
+                    <div class="room-content">
+                        <h4>2-Informatika va O‘quv Xonasi</h4>
+                        <p>Devor bo‘ylab joylashtirilgan kompyuter jamlanmalari, o‘quvchilar partalari, kitob javonlari va rang-barang o‘quv plakatlari bilan jihozlangan yorug‘ xona.</p>
+                        <button class="btn-card open-modal-btn"
+                            data-title="2-Informatika va O‘quv Xonasi"
+                            data-img="images/classrooms/informatics-room.jpg"
+                            data-desc="Ushbu xonada ham nazariy darslar uchun yog‘och partalar, ham amaliy mashg‘ulotlar uchun devor bo‘ylab joylashtirilgan kompyuterlar, o‘quv qo‘llanmalar javonlari va rangli ko‘rgazmali plakatlar mavjud.">
+                            <span>Batafsil ko‘rish</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Room 2: English & General Classroom -->
+                <div class="room-card reveal">
+                    <div class="room-img-box">
+                        <img src="images/classrooms/english-classroom.jpg" alt="Xorijiy tillar va umumiy o‘quv sinfxonasi" loading="lazy">
+                        <span class="room-tag">O‘quv Sinfxonasi</span>
+                    </div>
+                    <div class="room-content">
+                        <h4>Ingliz Tili va Umumiy Sinfxona</h4>
+                        <p>Yorug‘ va shinam sinfxona. Xonada o‘quvchilar uchun oq jildli partalar, sinf doskasi, katta ekranli televizor va o‘quv ko‘rgazmalari mavjud.</p>
+                        <button class="btn-card open-modal-btn"
+                            data-title="Ingliz Tili va Umumiy Sinfxona"
+                            data-img="images/classrooms/english-classroom.jpg"
+                            data-desc="Xonada yashil sinf doskasi, katta ekranli monitor, ingliz alifbosi va sinf oynasi stendlari, shuningdek har bir partada O‘zbekiston bayroqchalari va toza oq jildlar mavjud.">
+                            <span>Batafsil ko‘rish</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Room 3: Bright Classroom Interior -->
+                <div class="room-card reveal">
+                    <div class="room-img-box">
+                        <img src="images/classrooms/general-classroom.jpg" alt="Ko‘rgazmali qurollarga boy sinfxona" loading="lazy">
+                        <span class="room-tag">Sinfxonasi</span>
+                    </div>
+                    <div class="room-content">
+                        <h4>Ko‘rgazmali Jihozlangan Sinfxona</h4>
+                        <p>Keng derazali, xona gullari, kitob javoni hamda o‘zbek va ingliz tillaridagi ko‘rgazmali jadvallar bilan bezatilgan shinam o‘quv xonasi.</p>
+                        <button class="btn-card open-modal-btn"
+                            data-title="Ko‘rgazmali Jihozlangan Sinfxona"
+                            data-img="images/classrooms/general-classroom.jpg"
+                            data-desc="Tabiiy yorug‘lik tushib turuvchi keng deraza, isitish radiatorlari, kitob javoni, yashil xona o‘simliklari va fanlarga oid ko‘rgazmali plakatlar o‘quvchilarga qulay muhit yaratadi.">
+                            <span>Batafsil ko‘rish</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Room 4: Russian Language Classroom -->
+                <div class="room-card reveal">
+                    <div class="room-img-box">
+                        <img src="images/classrooms/russian-classroom.jpg" alt="Rus tili va adabiyoti sinfxonasi" loading="lazy">
+                        <span class="room-tag">Til va Adabiyot</span>
+                    </div>
+                    <div class="room-content">
+                        <h4>Rus Tili va Adabiyoti Xonasi</h4>
+                        <p>Adiblar portretlari, til qoidalariga oid devoriy stendlar, tartibli partalar va deraza tokchasidagi gullar bilan jihozlangan sinfxona.</p>
+                        <button class="btn-card open-modal-btn"
+                            data-title="Rus Tili va Adabiyoti Xonasi"
+                            data-img="images/classrooms/russian-classroom.jpg"
+                            data-desc="Xona devorlarida mashhur yozuvchilar portretlari va grammatik ko‘rgazmalar joylashtirilgan. Partalar oq qoplamalar bilan tartibli bezatilgan.">
+                            <span>Batafsil ko‘rish</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPORT ZALI -->
+    <section class="sports-section" id="sport-zali">
+        <div class="container">
+            <div class="sports-wrapper">
+                <div class="sports-media reveal">
+                    <div class="sports-main-img lightbox-trigger" data-img="images/sports/gym-hall.jpg" data-title="5-Maktab yopiq sport zali" data-desc="Voleybol to‘ri, basketbol halqasi, Olimpiya ramzlari va maxsus chiziqli yog‘och pol qoplamasi.">
+                        <img src="images/sports/gym-hall.jpg" alt="5-Maktab yopiq sport zali" loading="lazy">
+                        <div class="sports-img-badge">Yopiq Sport Zali</div>
+                    </div>
+                    <div class="sports-sub-card lightbox-trigger" data-img="images/sports/outdoor-pullup.jpg" data-title="Ochiq havodagi turnik moslamasi" data-desc="Maktab hovlisidagi yashil maydonda joylashgan jismoniy tarbiya turnigi.">
+                        <img src="images/sports/outdoor-pullup.jpg" alt="Maktab hovlisidagi turnik" loading="lazy">
+                        <div class="sports-sub-text">
+                            <strong>Ochiq Havo Mashg‘ulotlari</strong>
+                            <span>Hovlidagi jismoniy tarbiya turnigi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sports-content reveal">
+                    <span class="section-tag">Jismoniy Tarbiya</span>
+                    <h2 class="section-title">Sport — sog‘lom hayot garovi</h2>
+                    <p class="sports-lead">5-maktabda o‘quvchilarning jismonan chiniqishi va sport bilan muntazam shug‘ullanishi uchun keng va baland shiftli yopiq sport zali faoliyat yuritadi.</p>
+                    <p>Sport zalining pol qoplamasi maxsus yashil va sariq ranglarda bo‘yalgan yog‘och taxtadan iborat bo‘lib, o‘yin maydoni chiziqlari aniq belgilangan. Zalda voleybol o‘ynash uchun to‘r tortilgan, devorda basketbol shit va halqasi, Olimpiya halqalari hamda “Umid nihollari” ramzi o‘rnatilgan.</p>
+
+                    <div class="sports-features-grid">
+                        <div class="sport-feat">
+                            <div class="sport-feat-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                            </div>
+                            <div>
+                                <h4>Voleybol va Basketbol</h4>
+                                <p>To‘liq tortilgan voleybol to‘ri va basketbol halqasi.</p>
+                            </div>
+                        </div>
+                        <div class="sport-feat">
+                            <div class="sport-feat-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                            </div>
+                            <div>
+                                <h4>Maxsus Pol Qoplamasi</h4>
+                                <p>Silliq bo‘yalgan va maydon chiziqlari chizilgan yog‘och pol.</p>
+                            </div>
+                        </div>
+                        <div class="sport-feat">
+                            <div class="sport-feat-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Xavfsiz Deraza To‘rlari</h4>
+                                <p>Baland yorug‘ derazalar himoya to‘rlari bilan o‘ralgan.</p>
+                            </div>
+                        </div>
+                        <div class="sport-feat">
+                            <div class="sport-feat-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                            </div>
+                            <div>
+                                <h4>Gimnastika Jihozlari</h4>
+                                <p>Sport matlari, gimnastika o‘rindiqlari va tashqi turnik.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAKTAB KORIDORLARI (DISTINCT ARCHITECTURAL GALLERY STYLE) -->
+    <section class="corridors-section" id="koridorlar">
+        <div class="container">
+            <div class="section-header light reveal">
+                <span class="section-tag tag-light">Ichki Muhit</span>
+                <h2 class="section-title">Ozoda va ma'naviyatga boy maktab koridorlari</h2>
+                <p class="section-desc">Maktab foyesi va yo‘laklari milliy ruhdagi ko‘rgazmalar, o‘quv stendlari va yashil xona o‘simliklari bilan bezatilgan.</p>
+            </div>
+
+            <div class="corridors-showcase">
+                <!-- Corridor 1 -->
+                <div class="corridor-panel reveal">
+                    <div class="corridor-img-wrap lightbox-trigger" data-img="images/corridors/main-foyer.jpg" data-title="Maktab asosiy foyesi" data-desc="O‘zbekiston Respublikasi Davlat Gerbi, ma'naviyat burchagi, naqshinkor gilamlar va xona gullari.">
+                        <img src="images/corridors/main-foyer.jpg" alt="Maktab asosiy foyesi" loading="lazy">
+                        <div class="corridor-overlay-tag">1-Qavat Asosiy Foyesi</div>
+                    </div>
+                    <div class="corridor-details">
+                        <h3>Asosiy Foye va Ma'naviyat Burchagi</h3>
+                        <p>Kirish foyesida O‘zbekiston Respublikasining Davlat Gerbi, “Yangi O‘zbekiston — maktab ostonasidan boshlanadi!” shiori yozilgan stend, dars jadvali va xavfsizlik qoidalari burchagi joylashgan. Marmar tusli kafel polga milliy naqshli uzun gilamlar to‘shalgan.</p>
+                        <div class="corridor-tags">
+                            <span>Davlat ramzlari</span>
+                            <span>Naqshinkor gilamlar</span>
+                            <span>Ma'lumot stendlari</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Corridor 2 -->
+                <div class="corridor-panel reveal">
+                    <div class="corridor-img-wrap lightbox-trigger" data-img="images/corridors/long-hallway.jpg" data-title="O‘quv binosi ichki yo‘lagi" data-desc="PISA xalqaro baholash dasturi stendlari, oq qo‘sh tabaqali eshiklar, qizil naqshli yo‘lak gilami va tuvakdagi gullar.">
+                        <img src="images/corridors/long-hallway.jpg" alt="Maktab ichki koridori" loading="lazy">
+                        <div class="corridor-overlay-tag">O‘quv Xonalari Yo‘lagi</div>
+                    </div>
+                    <div class="corridor-details">
+                        <h3>Ko‘rgazmali va Yashil Yo‘laklar</h3>
+                        <p>Keng va yorug‘ ichki yo‘lak bo‘ylab oq rangli qo‘sh tabaqali sinfxona eshiklari, isitish radiatorlari va tuvaklarda parvarishlanayotgan yashil xona o‘simliklari joylashgan. Devorlarda xalqaro baholash dasturlariga tayyorgarlik bo‘yicha ma'rifiy stendlar ilingan.</p>
+                        <div class="corridor-tags">
+                            <span>Oq qo‘sh eshiklar</span>
+                            <span>Xona o‘simliklari</span>
+                            <span>O‘quv ko‘rgazmalari</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAKTAB HOVLISI -->
+    <section class="courtyard-section" id="maktab-hovlisi">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Tashqi Hudud</span>
+                <h2 class="section-title">Obodonlashtirilgan va yashil maktab hovlisi</h2>
+                <p class="section-desc">Daraxtlar, gulzorlar, bayramona bezatilgan kirish qismi va saf maydonchasi bilan tanishing.</p>
+            </div>
+
+            <div class="courtyard-grid">
+                <!-- Item 1 -->
+                <div class="yard-card large reveal">
+                    <div class="yard-img lightbox-trigger" data-img="images/exterior/courtyard-garden.jpg" data-title="Gullarga burkangan maktab hovlisi" data-desc="Yashil daraxtlar va obodonlashtirilgan hudud maktab hovlisiga o‘zgacha ko‘rinish bag‘ishlaydi.">
+                        <img src="images/exterior/courtyard-garden.jpg" alt="Maktab hovlisidagi gulzorlar" loading="lazy">
+                    </div>
+                    <div class="yard-caption">
+                        <h4>Yashil Gulzorlar va Daraxtlar</h4>
+                        <p>Yashil daraxtlar va obodonlashtirilgan hudud maktab hovlisiga o‘zgacha ko‘rinish bag‘ishlaydi. Atirgul butalari va manzarali o‘simliklar parvarish qilinadi.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="yard-card reveal">
+                    <div class="yard-img lightbox-trigger" data-img="images/exterior/festive-ribbons.jpg" data-title="Bayramona bezatilgan maktab kirish qismi" data-desc="Bayramona bezatilgan maktab kirish qismi va plitkali markaziy yo‘lak.">
+                        <img src="images/exterior/festive-ribbons.jpg" alt="Bayramona bezatilgan maktab kirish qismi" loading="lazy">
+                    </div>
+                    <div class="yard-caption">
+                        <h4>Bayramona Bezatilgan Kirish Qismi</h4>
+                        <p>Maktab bayroqlari rangidagi lentalar bilan bezatilgan markaziy kirish yo‘lagi o‘quvchilarga ko‘tarinki kayfiyat ulashadi.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="yard-card reveal">
+                    <div class="yard-img lightbox-trigger" data-img="images/exterior/gate-blue-sky.jpg" data-title="Maktab darvozasi va tashqi ko‘rinishi" data-desc="Milliy mato bezaklari va obodonlashtirish banneri o‘rnatilgan tashqi panjara.">
+                        <img src="images/exterior/gate-blue-sky.jpg" alt="Maktab darvozasi" loading="lazy">
+                    </div>
+                    <div class="yard-caption">
+                        <h4>Tashqi Panjara va Darvoza</h4>
+                        <p>Toza va tartibli oq panjara, milliy naqshli bezaklar hamda ko‘cha bo‘ylab ekilgan soyali daraxtlar.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="yard-card reveal">
+                    <div class="yard-img lightbox-trigger" data-img="images/exterior/side-stairs.jpg" data-title="O‘quv binosining yon qismi va zinapoyasi" data-desc="Ikki qavatli binoning yon fasadi, yashil daraxtlar va ikkinchi qavatga chiquvchi tashqi zinapoya.">
+                        <img src="images/exterior/side-stairs.jpg" alt="Maktab binosining yon ko‘rinishi" loading="lazy">
+                    </div>
+                    <div class="yard-caption">
+                        <h4>Binoning Yon Qismi va Zinapoya</h4>
+                        <p>Ikkinchi qavatga olib chiquvchi mustahkam tashqi zinapoya, keng derazalar va bino atrofidagi yashil bog‘.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="yard-card reveal">
+                    <div class="yard-img lightbox-trigger" data-img="images/exterior/drill-yard.jpg" data-title="Saf va mashg‘ulot maydonchasi" data-desc="Sariq chiziqlar bilan belgilangan asfalt maydoncha, o‘quv stendlari va daraxtlar.">
+                        <img src="images/exterior/drill-yard.jpg" alt="Maktab saf maydonchasi" loading="lazy">
+                    </div>
+                    <div class="yard-caption">
+                        <h4>Saf va Mashg‘ulot Maydonchasi</h4>
+                        <p>Chaqiruvga qadar boshlang‘ich tayyorgarlik va saf mashg‘ulotlari uchun sariq chiziqlar bilan belgilangan maxsus asfalt maydoncha.</p>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="yard-card reveal">
+                    <div class="yard-img lightbox-trigger" data-img="images/exterior/side-garden.jpg" data-title="Maktab bog‘i va mevali daraxtlar" data-desc="O‘quv binosi yonidagi parvarishlangan mevali va manzarali daraxtlar bog‘i.">
+                        <img src="images/exterior/side-garden.jpg" alt="Maktab bog‘i" loading="lazy">
+                    </div>
+                    <div class="yard-caption">
+                        <h4>Maktab Bog‘i</h4>
+                        <p>Bino yonida joylashgan yashil bog‘da tanalari oqlangan ko‘plab mevali va manzarali daraxtlar o‘sadi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALEREYA -->
+    <section class="gallery-section" id="galereya">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Foto Galereya</span>
+                <h2 class="section-title">5-Maktabning barcha saralangan rasmlari</h2>
+                <p class="section-desc">Bo‘limlar bo‘yicha saralang va istalgan rasmni bosib katta formatda tomosha qiling.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="gallery-filters reveal" role="tablist" aria-label="Galereya filtrlari">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="exterior">Tashqi ko‘rinish</button>
+                <button class="filter-btn" data-filter="classrooms">Sinfxonalar</button>
+                <button class="filter-btn" data-filter="sports">Sport zali</button>
+                <button class="filter-btn" data-filter="corridors">Koridorlar</button>
+                <button class="filter-btn" data-filter="courtyard">Hovli</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Exterior -->
+                <div class="gallery-item" data-category="exterior" data-img="images/exterior/main-building.jpg" data-title="5-Maktab asosiy binosi" data-desc="Ikki qavatli asosiy o‘quv binosi va markaziy kirish qismi.">
+                    <img src="images/exterior/main-building.jpg" alt="5-Maktab asosiy binosi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Tashqi ko‘rinish</span>
+                        <h4>5-Maktab asosiy binosi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="exterior" data-img="images/exterior/main-gate-festive.jpg" data-title="Asosiy kirish darvozasi" data-desc="Bayramona bezatilgan asosiy kirish darvozasi.">
+                    <img src="images/exterior/main-gate-festive.jpg" alt="Asosiy kirish darvozasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Tashqi ko‘rinish</span>
+                        <h4>Asosiy kirish darvozasi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="exterior" data-img="images/exterior/gate-blue-sky.jpg" data-title="Maktab tashqi ko‘rinishi va panjarasi" data-desc="Musaffo osmon ostidagi maktab darvozasi va o‘quv binosi.">
+                    <img src="images/exterior/gate-blue-sky.jpg" alt="Maktab tashqi ko‘rinishi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Tashqi ko‘rinish</span>
+                        <h4>Maktab tashqi ko‘rinishi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="exterior" data-img="images/exterior/side-stairs.jpg" data-title="O‘quv binosining yon fasadi" data-desc="Ikki qavatli o‘quv binosi va tashqi zinapoya.">
+                    <img src="images/exterior/side-stairs.jpg" alt="O‘quv binosining yon fasadi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Tashqi ko‘rinish</span>
+                        <h4>Binoning yon fasadi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="exterior" data-img="images/exterior/side-gate.jpg" data-title="Maktabning ikkinchi kirish darvozasi" data-desc="Maktab hududiga kiruvchi qo‘shimcha darvoza.">
+                    <img src="images/exterior/side-gate.jpg" alt="Ikkinchi kirish darvozasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Tashqi ko‘rinish</span>
+                        <h4>Qo‘shimcha kirish darvozasi</h4>
+                    </div>
+                </div>
+
+                <!-- Classrooms -->
+                <div class="gallery-item" data-category="classrooms" data-img="images/classrooms/modern-it-lab.jpg" data-title="Zamonaviy kompyuter xonasi" data-desc="Yassi ekranli kompyuterlar va dasturlash pannosi bilan jihozlangan IT xonasi.">
+                    <img src="images/classrooms/modern-it-lab.jpg" alt="Zamonaviy kompyuter xonasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sinfxonalar</span>
+                        <h4>Zamonaviy kompyuter xonasi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classrooms" data-img="images/classrooms/it-lab-angle2.jpg" data-title="IT xonasi (ikkinchi ko‘rinish)" data-desc="Kompyuter xonasidagi ish o‘rinlari va markaziy stol.">
+                    <img src="images/classrooms/it-lab-angle2.jpg" alt="IT xonasi ikkinchi ko‘rinish" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sinfxonalar</span>
+                        <h4>IT xonasi ish o‘rinlari</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classrooms" data-img="images/classrooms/informatics-room.jpg" data-title="2-Informatika sinfxonasi" data-desc="Kompyuterlar va o‘quv partalari bilan jihozlangan sinfxona.">
+                    <img src="images/classrooms/informatics-room.jpg" alt="2-Informatika sinfxonasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sinfxonalar</span>
+                        <h4>2-Informatika sinfxonasi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classrooms" data-img="images/classrooms/english-classroom.jpg" data-title="Ingliz tili va umumiy sinfxona" data-desc="Doska, katta ekran va oq jildli partalar bilan jihozlangan sinf.">
+                    <img src="images/classrooms/english-classroom.jpg" alt="Ingliz tili sinfxonasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sinfxonalar</span>
+                        <h4>Ingliz tili sinfxonasi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classrooms" data-img="images/classrooms/general-classroom.jpg" data-title="Ko‘rgazmali jihozlangan sinfxona" data-desc="Kitob javoni, gullar va o‘quv plakatlari bilan bezatilgan xona.">
+                    <img src="images/classrooms/general-classroom.jpg" alt="Ko‘rgazmali sinfxona" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sinfxonalar</span>
+                        <h4>Ko‘rgazmali sinfxona</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classrooms" data-img="images/classrooms/russian-classroom.jpg" data-title="Rus tili va adabiyoti sinfxonasi" data-desc="Adiblar portretlari va tartibli partalarga ega o‘quv xonasi.">
+                    <img src="images/classrooms/russian-classroom.jpg" alt="Rus tili sinfxonasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sinfxonalar</span>
+                        <h4>Rus tili sinfxonasi</h4>
+                    </div>
+                </div>
+
+                <!-- Sports -->
+                <div class="gallery-item" data-category="sports" data-img="images/sports/gym-hall.jpg" data-title="Maktab yopiq sport zali" data-desc="Voleybol to‘ri, basketbol halqasi va Olimpiya ramzli sport zali.">
+                    <img src="images/sports/gym-hall.jpg" alt="Maktab sport zali" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sport zali</span>
+                        <h4>Yopiq sport zali</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="sports" data-img="images/sports/outdoor-pullup.jpg" data-title="Tashqi sport turnigi" data-desc="Maktab hovlisidagi jismoniy tarbiya turnigi.">
+                    <img src="images/sports/outdoor-pullup.jpg" alt="Tashqi sport turnigi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sport zali</span>
+                        <h4>Hovlidagi sport turnigi</h4>
+                    </div>
+                </div>
+
+                <!-- Corridors -->
+                <div class="gallery-item" data-category="corridors" data-img="images/corridors/main-foyer.jpg" data-title="Maktab asosiy foyesi" data-desc="Davlat Gerbi, ma'naviyat burchagi va naqshinkor gilamli foye.">
+                    <img src="images/corridors/main-foyer.jpg" alt="Maktab asosiy foyesi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Koridorlar</span>
+                        <h4>Asosiy kirish foyesi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="corridors" data-img="images/corridors/long-hallway.jpg" data-title="O‘quv korpusi yo‘lagi" data-desc="O‘quv stendlari, xona gullari va uzun gilamli toza koridor.">
+                    <img src="images/corridors/long-hallway.jpg" alt="O‘quv korpusi yo‘lagi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Koridorlar</span>
+                        <h4>O‘quv korpusi koridori</h4>
+                    </div>
+                </div>
+
+                <!-- Courtyard -->
+                <div class="gallery-item" data-category="courtyard" data-img="images/exterior/courtyard-garden.jpg" data-title="Maktab hovlisidagi gulzor" data-desc="Atirgullar va manzarali butalar ekilgan maktab hovlisi.">
+                    <img src="images/exterior/courtyard-garden.jpg" alt="Maktab hovlisi gulzori" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hovli</span>
+                        <h4>Gullarga burkangan hovli</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="courtyard" data-img="images/exterior/festive-ribbons.jpg" data-title="Bayramona lentalar bilan bezatilgan hovli" data-desc="Markaziy plitkali yo‘lak ustidagi bayramona bezaklar.">
+                    <img src="images/exterior/festive-ribbons.jpg" alt="Bayramona lentalar" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hovli</span>
+                        <h4>Bayramona kirish yo‘lagi</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="courtyard" data-img="images/exterior/shady-walkway.jpg" data-title="Soyali daraxtzor yo‘lak" data-desc="Baland daraxtlar soyasidagi toza asfalt yo‘lak.">
+                    <img src="images/exterior/shady-walkway.jpg" alt="Soyali yo‘lak" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hovli</span>
+                        <h4>Soyali daraxtzor yo‘lak</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="courtyard" data-img="images/exterior/side-garden.jpg" data-title="Maktab bog‘i" data-desc="O‘quv binosi yonidagi mevali va manzarali daraxtlar bog‘i.">
+                    <img src="images/exterior/side-garden.jpg" alt="Maktab bog‘i" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hovli</span>
+                        <h4>Yashil maktab bog‘i</h4>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="courtyard" data-img="images/exterior/drill-yard.jpg" data-title="Saf tayyorgarligi maydonchasi" data-desc="Sariq chiziqlar bilan belgilangan ochiq mashg‘ulot maydonchasi.">
+                    <img src="images/exterior/drill-yard.jpg" alt="Saf tayyorgarligi maydonchasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Hovli</span>
+                        <h4>Saf tayyorgarligi maydonchasi</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALOQA VA MA'LUMOT -->
+    <section class="contact-section" id="aloqa">
+        <div class="container">
+            <div class="contact-box reveal">
+                <div class="contact-info">
+                    <span class="section-tag">Bog‘lanish</span>
+                    <h2>5-Maktab bilan bog‘laning</h2>
+                    <p>Maktabimiz faoliyati, o‘quv jarayonlari va qabul masalalari bo‘yicha savollaringiz bo‘lsa, biz bilan bog‘lanishingiz mumkin.</p>
+
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <div class="c-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <strong>Manzil</strong>
+                                <span>5-Sonli Umumiy O‘rta Ta'lim Maktabi</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="c-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <strong>Ish vaqti</strong>
+                                <span>Dushanba – Shanba: 08:00 – 17:00</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="c-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <strong>Qabulxona</strong>
+                                <span>+998 (--) --- -- --</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Xabar qoldirish</h3>
+                    <div class="form-group">
+                        <label for="senderName">Ism va familiyangiz</label>
+                        <input type="text" id="senderName" required placeholder="Ismingizni kiriting">
+                    </div>
+                    <div class="form-group">
+                        <label for="senderPhone">Telefon raqamingiz</label>
+                        <input type="tel" id="senderPhone" required placeholder="+998 90 123 45 67">
+                    </div>
+                    <div class="form-group">
+                        <label for="senderMessage">Murojaat mazmuni</label>
+                        <textarea id="senderMessage" rows="3" required placeholder="Savol yoki taklifingizni yozing..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Xabarni yuborish</button>
+                    <p class="form-feedback" id="formFeedback" role="status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#bosh-sahifa" class="logo footer-logo">
+                    <span class="logo-badge">5</span>
+                    <div class="logo-text">
+                        <span class="logo-title">5-MAKTAB</span>
+                        <span class="logo-sub">Bilim va tarbiya maskani</span>
+                    </div>
+                </a>
+                <p>5-sonli umumiy o‘rta ta'lim maktabi — o‘quvchilarga zamonaviy bilim, yuksak ma'naviyat va sog‘lom turmush tarzi ko‘nikmalarini beruvchi ta'lim maskani.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Sayt bo‘limlari</h4>
+                <ul>
+                    <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+                    <li><a href="#maktab-haqida">Maktab haqida</a></li>
+                    <li><a href="#sinfxonalar">Sinfxonalar</a></li>
+                    <li><a href="#maktab-hovlisi">Maktab hovlisi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Qo‘shimcha</h4>
+                <ul>
+                    <li><a href="#sport-zali">Sport zali</a></li>
+                    <li><a href="#koridorlar">Maktab koridorlari</a></li>
+                    <li><a href="#galereya">Foto galereya</a></li>
+                    <li><a href="#aloqa">Aloqa</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 5-Maktab. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="backToTop" aria-label="Tepaga qaytish">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Rasmni kattalashtirib ko‘rish">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Yopish">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Oldingi rasm">&#10094;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+                <span class="lightbox-counter" id="lightboxCounter"></span>
+            </div>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Keyingi rasm">&#10095;</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
